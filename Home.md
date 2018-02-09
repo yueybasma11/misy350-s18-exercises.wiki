@@ -8,8 +8,11 @@ Welcome to the misy350-s18-exercises wiki!
 
 ...
 **git clone**
+
 **git pull**
+
 **git push**
+
 
 - item 1
 - item 2
